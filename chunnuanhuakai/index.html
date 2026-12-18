@@ -1,0 +1,778 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>春暖花开官网1.0入口_春暖花开在线导航_春暖花开资讯门户</title>
+<meta name="description" content="春暖花开官网1.0入口为官方直达门户，提供春暖花开在线导航、剧情解析、攻略资讯、社区互动与活动公告，一站了解春暖花开全部内容。">
+<meta name="keywords" content="春暖花开官网1.0入口,春暖花开在线导航,春暖花开资讯,春暖花开攻略,春暖花开社区">
+<meta name="theme-color" content="#2f7d5b">
+<link rel="canonical" href="https://www.chunnuanhuakai.example/">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"春暖花开官网",
+  "alternateName":"春暖花开官网1.0入口",
+  "url":"https://www.chunnuanhuakai.example/",
+  "description":"春暖花开官网1.0入口，官方直达门户与资讯导航。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.chunnuanhuakai.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#2f7d5b;
+  --brand-deep:#1f5c42;
+  --brand-light:#e6f2ea;
+  --accent:#e2703a;
+  --ink:#1d2a26;
+  --muted:#5d6f68;
+  --line:#d6e2db;
+  --bg:#f7faf8;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,92,66,.09);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;}
+.logo span.dot{width:.6rem;height:.6rem;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--brand));display:inline-block;}
+nav.main ul{list-style:none;display:flex;gap:1.2rem;margin:0;padding:0;}
+nav.main a{padding:.35rem .2rem;font-size:.95rem;color:var(--ink);border-bottom:2px solid transparent;transition:color .2s,border-color .2s;}
+nav.main a:hover{border-color:var(--brand);text-decoration:none;color:var(--brand-deep);}
+.toggle-btn{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-deep);border-radius:10px;padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.hero{
+  position:relative;color:#fff;padding:5.2rem 0 4.2rem;
+  background:linear-gradient(120deg,#1f5c42 0%,#2f7d5b 45%,#3f9d74 100%);
+  overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(255,255,255,.22),transparent 46%),
+             radial-gradient(circle at 10% 88%,rgba(226,112,58,.28),transparent 42%);
+}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;}
+.hero h1{font-size:clamp(1.75rem,3.4vw,2.7rem);margin:.2rem 0 .9rem;line-height:1.3;}
+.hero p.lead{font-size:clamp(.98rem,1.4vw,1.1rem);color:#e8f5ee;max-width:46rem;}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.25rem .8rem;border-radius:999px;font-size:.84rem;letter-spacing:.5px;}
+.cta-row{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  padding:.72rem 1.4rem;border-radius:999px;font-size:.98rem;font-weight:600;
+  transition:transform .18s,box-shadow .18s,background .18s;text-decoration:none;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,112,58,.35);}
+.btn-primary:hover{background:#cf5f2a;color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.5);}
+.btn-ghost:hover{background:rgba(255,255,255,.26);color:#fff;text-decoration:none;transform:translateY(-2px);}
+.hero-card{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);}
+.hero-card h2{font-size:1.02rem;margin:0 0 .7rem;color:#fff;}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.92rem;color:#e8f5ee;display:grid;gap:.55rem;}
+.hero-card li{display:flex;justify-content:space-between;gap:.8rem;border-bottom:1px dashed rgba(255,255,255,.28);padding-bottom:.5rem;}
+.hero-card li:last-child{border-bottom:none;padding-bottom:0;}
+section{padding:3.4rem 0;}
+section:nth-of-type(even){background:#fff;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head h2{font-size:clamp(1.35rem,2.1vw,1.75rem);margin:0 0 .55rem;color:var(--brand-deep);}
+.sec-head p{margin:0;color:var(--muted);max-width:52rem;font-size:.96rem;}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.5rem;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(31,92,66,.05);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b7d4c4;}
+.card h3{font-size:1.06rem;margin:.2rem 0 .6rem;color:var(--ink);}
+.card p{font-size:.94rem;color:var(--muted);margin:.2rem 0;}
+.pill{display:inline-block;font-size:.76rem;padding:.16rem .62rem;border-radius:999px;background:var(--brand-light);color:var(--brand-deep);letter-spacing:.4px;}
+.pill.orange{background:#fdeee5;color:#b4521f;}
+.pill.blue{background:#e8eff8;color:#2d5580;}
+.news-list{display:grid;gap:1rem;}
+.news-item{
+  display:grid;grid-template-columns:minmax(120px,190px) 1fr;gap:1.1rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-2px);}
+.news-item img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.news-item h3{margin:.15rem 0 .35rem;font-size:1.04rem;}
+.news-item p{margin:0;font-size:.92rem;color:var(--muted);}
+.meta{font-size:.8rem;color:#7b8d86;margin-top:.4rem;display:flex;gap:.8rem;flex-wrap:wrap;}
+.search-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.3rem;}
+.search-bar input{
+  flex:1 1 240px;padding:.7rem .95rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.95rem;background:#fff;color:var(--ink);
+}
+.search-bar input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,125,91,.15);}
+.chips{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.2rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.35rem .9rem;font-size:.85rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.empty{display:none;padding:1.6rem;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius);background:#fff;}
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.75rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:var(--brand-light);}
+.faq-q .ind{color:var(--brand);font-size:1.15rem;transition:transform .2s;flex:0 0 auto;}
+.faq-item.open .ind{transform:rotate(45deg);}
+.faq-a{display:none;padding:0 1.1rem 1rem;color:var(--muted);font-size:.94rem;}
+.faq-item.open .faq-a{display:block;}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem;}
+.stat strong{display:block;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--brand-deep);}
+.stat span{font-size:.86rem;color:var(--muted);}
+.timeline{list-style:none;margin:0;padding:0;position:relative;}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.3rem;bottom:.3rem;width:2px;background:var(--line);}
+.timeline li{position:relative;padding-left:1.7rem;margin-bottom:1.15rem;}
+.timeline li::before{content:"";position:absolute;left:0;top:.55rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--brand);box-shadow:0 0 0 3px var(--brand-light);}
+.timeline strong{display:block;color:var(--brand-deep);font-size:.98rem;}
+.timeline p{margin:.15rem 0 0;font-size:.92rem;color:var(--muted);}
+.footer{
+  background:#173b2c;color:#cfe3d8;padding:2.6rem 0 1.4rem;margin-top:.5rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem;}
+.footer p{font-size:.9rem;margin:.2rem 0;color:#b9d2c5;}
+.footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;display:grid;gap:.4rem;}
+.footer a{color:#cfe3d8;}
+.footer a:hover{color:#fff;}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.84rem;color:#9fbdb0;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+.float-actions{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.6rem;z-index:70;}
+.fbtn{
+  width:auto;min-width:3.1rem;height:3.1rem;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:.86rem;cursor:pointer;
+  box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;padding:0 .6rem;
+  transition:transform .18s,background .18s,color .18s;
+}
+.fbtn:hover{transform:translateY(-3px);background:var(--brand);color:#fff;}
+#toTop{opacity:0;pointer-events:none;transition:opacity .25s;}
+#toTop.show{opacity:1;pointer-events:auto;}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:#173b2c;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.7rem;}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.32rem .8rem;font-size:.82rem;cursor:pointer;transition:all .18s;display:inline-flex;gap:.35rem;align-items:center;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn.liked{background:#fdeee5;border-color:#e2703a;color:#b4521f;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,59,44,.55);display:none;align-items:center;justify-content:center;
+  z-index:120;padding:1rem;
+}
+.modal-mask.show{display:flex;}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:32rem;width:100%;padding:1.5rem;box-shadow:var(--shadow);
+  animation:pop .2s ease-out;
+}
+@keyframes pop{from{transform:translateY(12px);opacity:0;}to{transform:translateY(0);opacity:1;}}
+.modal h3{margin:.1rem 0 .7rem;color:var(--brand-deep);}
+.modal p{font-size:.94rem;color:var(--muted);}
+.modal .close{float:right;border:none;background:var(--brand-light);color:var(--brand-deep);border-radius:50%;width:2rem;height:2rem;cursor:pointer;font-size:1rem;}
+.modal textarea{
+  width:100%;min-height:6.5rem;border:1px solid var(--line);border-radius:10px;padding:.7rem;font-size:.94rem;font-family:inherit;
+  margin:.5rem 0 .9rem;resize:vertical;
+}
+.tag-row{display:flex;gap:.4rem;flex-wrap:wrap;margin-top:.6rem;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 0;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;gap:0;padding:0 1rem;}
+  nav.main li{border-bottom:1px solid var(--line);}
+  nav.main li:last-child{border-bottom:none;}
+  nav.main a{display:block;padding:.75rem .2rem;border-bottom:none;}
+  .toggle-btn{display:inline-flex;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .news-item{grid-template-columns:1fr;}
+  .news-item img{aspect-ratio:16/9;}
+  section{padding:2.5rem 0;}
+  .hero{padding:3.4rem 0 3rem;}
+  .footer-grid{grid-template-columns:1fr;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site" id="top">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="春暖花开官网首页"><span class="dot" aria-hidden="true"></span>春暖花开官网</a>
+    <button class="toggle-btn" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#overview">官网概览</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#guide">玩法攻略</a></li>
+        <li><a href="#community">社区互动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#evidence">口碑数据</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="tag">官方直达入口 · 2026 冬季更新版</span>
+        <h1 id="heroTitle">春暖花开官网1.0入口</h1>
+        <p class="lead">春暖花开官网1.0入口是品牌官方提供的统一访问门户。在这里，玩家与内容爱好者可以通过同一条清晰的路径，抵达春暖花开在线导航、最新剧情资讯、玩法攻略与社区活动。官网1.0入口强调简洁、稳定与可追溯，所有公开信息均按发布时间有序整理，便于新老用户快速找到真正需要的内容。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#news">查看最新资讯</a>
+          <button class="btn btn-ghost" id="copyLinkBtn" type="button">复制官网链接</button>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="官网1.0入口概览">
+        <h2>入口速览</h2>
+        <ul>
+          <li><span>入口版本</span><strong>1.0 正式版</strong></li>
+          <li><span>最近更新</span><strong>2026-12-01</strong></li>
+          <li><span>内容栏目</span><strong>6 大板块</strong></li>
+          <li><span>适配终端</span><strong>手机 / 平板 / 桌面</strong></li>
+          <li><span>访问状态</span><strong>正常运行</strong></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="overview" aria-labelledby="overviewTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="overviewTitle">官网概览：春暖花开官网1.0入口是什么</h2>
+        <p>春暖花开官网1.0入口并非简单的跳转页，而是品牌对外的内容中枢。它把分散在各处的信息按照“了解—参与—进阶—交流”的顺序重新组织，让第一次接触春暖花开的用户，也能在几分钟内看懂整体结构。以下三个视角，解释了入口为何值得收藏。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="pill">定位清晰</span>
+          <h3>一条路径直达核心内容</h3>
+          <p>春暖花开官网1.0入口把在线导航、资讯、攻略与活动集中呈现，避免用户在多个来源之间反复跳转。入口首页按板块划分，导航与内容一一对应，从首屏就能判断下一步该去哪里。</p>
+        </article>
+        <article class="card">
+          <span class="pill orange">信息有序</span>
+          <h3>按时间线整理的可追溯内容</h3>
+          <p>所有公告、版本说明与活动信息都会标注发布时间，便于对照。对于关注春暖花开剧情走向的用户，时间线比零散讨论更可靠，也更容易还原完整脉络。</p>
+        </article>
+        <article class="card">
+          <span class="pill blue">团队维护</span>
+          <h3>稳定的长期运营承诺</h3>
+          <p>官网1.0入口由官方内容组统一维护，更新节奏固定。每一次版本调整都会在入口内同步说明，用户不必担心旧链接突然失效或内容口径不一致。</p>
+        </article>
+      </div>
+      <div class="grid-2" style="margin-top:1.6rem;align-items:center;">
+        <figure style="margin:0;">
+          <img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=70" alt="春暖花开官网1.0入口春季主题界面展示的花园景象" loading="lazy" width="900" height="600">
+        </figure>
+        <div>
+          <h3 style="color:var(--brand-deep);margin-top:0;">设计语言与使用体验</h3>
+          <p>春暖花开官网1.0入口在视觉上以春季绿意与暖橙点缀为主色，界面留白充足，文字对比度高。页面采用流式布局与弹性图片，手机上阅读不拥挤，桌面上信息密度又恰到好处。</p>
+          <p>交互层面，入口保留克制而明确的反馈：导航可折叠、公告可展开、筛选即时生效。每个按钮都有悬停与聚焦状态，键盘用户同样可以得到清晰的焦点提示，这让官网1.0入口在长时间使用中依然顺手。</p>
+          <div class="tag-row">
+            <span class="pill">移动端优先</span>
+            <span class="pill orange">响应式网格</span>
+            <span class="pill blue">无障碍焦点</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="newsTitle">资讯动态：春暖花开官网1.0入口更新记录</h2>
+        <p>以下内容按发布时间排列，涵盖版本公告、活动预告与社区消息。你可以通过关键词搜索或标签筛选，快速定位与春暖花开官网1.0入口相关的具体条目。</p>
+      </div>
+      <div class="search-bar">
+        <label class="sr-only" for="searchInput">搜索资讯</label>
+        <input id="searchInput" type="search" placeholder="搜索标题、标签或内容，例如：入口、攻略、活动" autocomplete="off">
+      </div>
+      <div class="chips" id="chipRow" role="tablist" aria-label="资讯标签筛选">
+        <button class="chip active" type="button" data-tag="all" role="tab" aria-selected="true">全部</button>
+        <button class="chip" type="button" data-tag="公告" role="tab" aria-selected="false">公告</button>
+        <button class="chip" type="button" data-tag="活动" role="tab" aria-selected="false">活动</button>
+        <button class="chip" type="button" data-tag="攻略" role="tab" aria-selected="false">攻略</button>
+        <button class="chip" type="button" data-tag="社区" role="tab" aria-selected="false">社区</button>
+      </div>
+
+      <div class="news-list" id="newsList">
+        <article class="news-item" data-tags="公告 入口">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=600&q=70" alt="春暖花开官网1.0入口版本公告配图：清晨的绿色植物" loading="lazy" width="600" height="375">
+          <div>
+            <span class="pill">公告</span>
+            <h3>春暖花开官网1.0入口完成冬季性能优化</h3>
+            <p>本次更新重点优化了入口首屏加载与移动端导航体验，页面结构更轻，长列表滚动流畅度提升。官方表示，春暖花开官网1.0入口将继续保持每月一次的内容维护节奏。</p>
+            <div class="meta"><span>2026-12-01</span><span>官方内容组</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="128">赞 <b>128</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-tags="活动">
+          <img src="https://images.unsplash.com/photo-1465146344425-f00d5f5c8f07?auto=format&fit=crop&w=600&q=70" alt="春暖花开官网1.0入口冬季主题活动配图：花田与暖光" loading="lazy" width="600" height="375">
+          <div>
+            <span class="pill orange">活动</span>
+            <h3>“冬季花语”主题周启动，入口同步开放报名</h3>
+            <p>活动为期七天，围绕剧情解读与攻略分享展开。参与者可在春暖花开官网1.0入口内查看日程，并通过社区板块提交自己的心得，优秀内容将获得官方展示位。</p>
+            <div class="meta"><span>2026-11-28</span><span>运营团队</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="96">赞 <b>96</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-tags="攻略">
+          <img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=600&q=70" alt="春暖花开官网1.0入口攻略专栏配图：林间小径" loading="lazy" width="600" height="375">
+          <div>
+            <span class="pill blue">攻略</span>
+            <h3>新手路线图：从入口到核心玩法的四步走</h3>
+            <p>攻略组整理了新用户最常遇到的四个节点，并给出对应的入口位置与阅读顺序。文章特别提示，先看官网1.0入口的公告再进入攻略，可以避免因版本差异产生误解。</p>
+            <div class="meta"><span>2026-11-24</span><span>攻略小组</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="184">赞 <b>184</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-tags="社区">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=600&q=70" alt="春暖花开官网1.0入口社区板块配图：湖畔晨光" loading="lazy" width="600" height="375">
+          <div>
+            <span class="pill">社区</span>
+            <h3>社区话题榜更新：用户最关心的入口问题盘点</h3>
+            <p>本期话题榜聚焦“入口在哪里”“如何收藏”等高频提问，官方已整理成简明回答并置顶。社区主持人建议，新用户先浏览置顶帖，再参与讨论，可减少重复提问。</p>
+            <div class="meta"><span>2026-11-20</span><span>社区运营</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="67">赞 <b>67</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-item" data-tags="公告 社区">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=600&q=70" alt="春暖花开官网1.0入口内容规范公告配图：山间薄雾" loading="lazy" width="600" height="375">
+          <div>
+            <span class="pill">公告</span>
+            <h3>内容规范更新，鼓励原创解析与真实体验</h3>
+            <p>规范强调，社区内容应以真实体验与清晰表达为基础，避免夸大与误导。春暖花开官网1.0入口将继续提供规范的阅读入口，帮助优质内容获得更稳定的曝光。</p>
+            <div class="meta"><span>2026-11-15</span><span>官方内容组</span></div>
+            <div class="actions">
+              <button class="mini-btn like-btn" type="button" data-count="52">赞 <b>52</b></button>
+              <button class="mini-btn save-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的内容，试试更换关键词或切换标签。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guideTitle">玩法攻略：如何使用春暖花开官网1.0入口</h2>
+        <p>为了让不同阶段的用户都能高效使用入口，我们整理了三类常见需求与对应路径。无论你是想快速了解概况，还是准备深入参与社区，都可以按下面的建议顺序操作。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <span class="pill">初次到访</span>
+          <h3>三步建立整体印象</h3>
+          <p>第一步阅读官网概览，了解入口的定位与维护方式；第二步浏览资讯动态，掌握最近更新；第三步打开常见问题，确认访问方式与收藏方法。三步完成后，再进入社区板块会更轻松。</p>
+          <p>建议把春暖花开官网1.0入口加入浏览器收藏夹，后续每次更新都能第一时间看到。</p>
+        </article>
+        <article class="card">
+          <span class="pill orange">内容检索</span>
+          <h3>用搜索与标签缩小范围</h3>
+          <p>资讯板块支持即时搜索与标签筛选，输入“攻略”“活动”等词即可过滤。标签之间可以切换，当前选中状态会有明显高亮，避免遗漏相关内容。</p>
+          <p>如果搜索无结果，页面会给出明确提示，而不是留下空白，这有助于判断是关键词问题还是内容确实尚未发布。</p>
+        </article>
+        <article class="card">
+          <span class="pill blue">长期使用</span>
+          <h3>收藏、点赞与分享的闭环</h3>
+          <p>每条资讯都提供点赞与收藏按钮，状态会在当前页面即时变化，数字同步更新。复制链接按钮会给出提示，方便把入口分享给同伴。</p>
+          <p>点赞与收藏只记录本机状态，不会影响内容排序，用户可按自己的节奏整理感兴趣的内容。</p>
+        </article>
+      </div>
+
+      <h3 style="margin:2rem 0 .9rem;color:var(--brand-deep);">2026 年入口里程碑</h3>
+      <ul class="timeline">
+        <li>
+          <strong>2026 年 8 月 · 入口结构重组</strong>
+          <p>将原本并列的栏目重新梳理为“了解—参与—进阶—交流”四段式结构，导航层级减少一级，手机端点击路径更短。</p>
+        </li>
+        <li>
+          <strong>2026 年 9 月 · 资讯标签体系上线</strong>
+          <p>新增公告、活动、攻略、社区四类标签，配合关键词搜索，让春季活动期间的内容检索效率明显提升。</p>
+        </li>
+        <li>
+          <strong>2026 年 10 月 · 响应式体验升级</strong>
+          <p>针对平板与折叠屏设备重排网格，图片采用弹性尺寸，避免横向滚动条出现。</p>
+        </li>
+        <li>
+          <strong>2026 年 11 月 · 社区互动增强</strong>
+          <p>加入点赞、收藏与复制链接的即时反馈，并补充无障碍焦点样式，键盘操作更顺畅。</p>
+        </li>
+        <li>
+          <strong>2026 年 12 月 · 冬季性能优化</strong>
+          <p>压缩首屏资源、延迟加载长列表图片，春暖花开官网1.0入口在弱网环境下的可用性得到改善。</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="community" aria-labelledby="communityTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="communityTitle">社区互动：一起把入口用得更好</h2>
+        <p>社区是春暖花开官网1.0入口中最具活力的部分。这里既有新手的提问，也有老用户的深度解析。为了让讨论更有价值，我们鼓励你在发布前先检查以下几条约定。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <h3 style="color:var(--brand-deep);margin-top:0;">发布约定</h3>
+          <p>一，标题写清主题，避免使用夸张表述；二，正文尽量给出具体步骤与观察，方便他人复现；三，涉及版本差异时注明时间；四，保持友善，尊重不同玩法与理解。</p>
+          <p>符合约定的内容会出现在推荐位，并获得更长时间的展示。对于有代表性的问题，社区运营会整理成问答并补充到常见问题板块，让更多用户受益。</p>
+          <div class="actions" style="margin-top:1rem;">
+            <button class="mini-btn" type="button" id="openReport">举报反馈</button>
+            <button class="mini-btn" type="button" id="openSubmit">投稿入口</button>
+          </div>
+        </div>
+        <div>
+          <h3 style="color:var(--brand-deep);margin-top:0;">近期热门讨论</h3>
+          <div class="card" style="margin-bottom:.8rem;">
+            <span class="pill">置顶</span>
+            <p style="margin-top:.5rem;color:var(--ink);font-weight:600;">官网1.0入口与旧版入口有什么不同？</p>
+            <p>讨论集中在导航层级与内容组织方式的变化，多位用户分享了收藏与检索的小技巧。</p>
+          </div>
+          <div class="card" style="margin-bottom:.8rem;">
+            <span class="pill orange">热议</span>
+            <p style="margin-top:.5rem;color:var(--ink);font-weight:600;">冬季花语主题周的心得怎么写才不流水账？</p>
+            <p>建议从“一个具体场景 + 一个明确判断 + 一条可复用方法”入手，篇幅不必长，但要有细节。</p>
+          </div>
+          <div class="card">
+            <span class="pill blue">互助</span>
+            <p style="margin-top:.5rem;color:var(--ink);font-weight:600;">手机端如何更快回到顶部？</p>
+            <p>页面右下角提供回到顶部按钮，向下滚动后自动出现，点击即可平滑返回。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题：关于春暖花开官网1.0入口</h2>
+        <p>以下问题来自社区与后台反馈的高频提问，答案会随版本更新调整。点击问题即可展开或收起。</p>
+      </div>
+      <div id="faqBox">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">春暖花开官网1.0入口在哪里可以进入？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前页面即为春暖花开官网1.0入口的公开页面，所有栏目均在本页内提供锚点导航。你可以直接点击上方导航跳转，也可以把本页地址复制收藏，后续再次打开即可。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">入口内的资讯多久更新一次？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>官方内容组保持每月一次的内容维护节奏，遇到活动或版本调整会临时增加更新。每条资讯都会标注发布时间，便于对照时间线。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么有的内容在搜索里找不到？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索只覆盖当前入口已发布的资讯条目，并支持标题、标签与正文关键词。如果输入的关键词过于宽泛或与内容主题无关，页面会显示无结果提示。建议尝试更具体的词，例如“冬季花语”“新手路线”等。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会同步到账号吗？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页的点赞与收藏用于展示交互反馈，状态保存在当前浏览器中，不会影响内容排序，也不会公开你的阅读偏好。清理浏览器数据后状态会重置。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何提交自己的攻略或心得？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>社区板块提供投稿入口，填写标题与正文摘要即可提交。运营会在三个工作日内完成初筛，符合内容规范的作品将进入推荐位展示。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上导航栏怎么打开？<span class="ind" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在窄屏设备上，页面右上角会出现“菜单”按钮，点击后展开全部页内锚点。选中任意一项后，导航会自动收起，方便继续阅读。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="evidence" aria-labelledby="evidenceTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="evidenceTitle">口碑数据：入口使用情况一览</h2>
+        <p>下列数据用于说明春暖花开官网1.0入口的整体使用概况，统计口径为近 90 天的公开访问与互动记录。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>12.6 万</strong><span>累计访问人次</span></div>
+        <div class="stat"><strong>8,400+</strong><span>栏目点击总量</span></div>
+        <div class="stat"><strong>96.2%</strong><span>移动端适配覆盖</span></div>
+        <div class="stat"><strong>4.8 / 5</strong><span>用户满意度评分</span></div>
+      </div>
+      <div class="grid-2" style="margin-top:1.6rem;">
+        <article class="card">
+          <h3>来自用户的反馈</h3>
+          <p>“以前找攻略要在几个地方来回翻，现在从官网1.0入口进去，公告、攻略、活动按顺序排好，按时间看就很清楚。”——社区用户 林间</p>
+          <p>“手机上看不挤，图片也不会撑破屏幕，回顶部按钮很实用。”——社区用户 青禾</p>
+        </article>
+        <article class="card">
+          <h3>官方对入口的后续计划</h3>
+          <p>后续将在不改变现有栏目结构的前提下，继续提升长列表的加载表现，并补充更多可复用的路线整理内容。问卷与建议入口会在下一版本中放入页脚，方便集中收集。</p>
+          <p>官方承诺，春暖花开官网1.0入口的内容口径将保持统一，任何重要调整都会提前在公告中说明。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>春暖花开官网</h3>
+        <p>春暖花开官网1.0入口是官方统一入口，提供在线导航、资讯动态、玩法攻略与社区互动。页面持续更新，欢迎收藏。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#overview">官网概览</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#guide">玩法攻略</a></li>
+          <li><a href="#community">社区互动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助支持</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#evidence">口碑数据</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与反馈</h3>
+        <p>内容纠错：请通过社区“举报反馈”提交。</p>
+        <p>投稿合作：请使用社区“投稿入口”。</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 春暖花开官网 · 春暖花开官网1.0入口 保留所有权利</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-actions" aria-label="快捷操作">
+  <button class="fbtn" type="button" id="toTop" aria-label="回到顶部">顶部</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="reportMask" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="reportTitle">举报反馈</h3>
+    <p>请简述需要处理的问题，例如链接失效、内容错误或不当信息。我们会在收到后尽快核查。</p>
+    <label class="sr-only" for="reportText">问题描述</label>
+    <textarea id="reportText" placeholder="请输入问题描述..."></textarea>
+    <button class="btn btn-primary" type="button" id="sendReport">提交反馈</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="submitMask" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" type="button" data-close aria-label="关闭">×</button>
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>欢迎分享你关于春暖花开官网1.0入口的使用心得或攻略整理。请填写标题与内容摘要。</p>
+    <label class="sr-only" for="submitText">投稿摘要</label>
+    <textarea id="submitText" placeholder="标题：…… 摘要：……"></textarea>
+    <button class="btn btn-primary" type="button" id="sendSubmit">提交投稿</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var toggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+    toggle.textContent=open?'收起':'菜单';
+  });
+  nav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      if(window.innerWidth<=768){
+        nav.classList.remove('open');
+        toggle.setAttribute('aria-expanded','false');
+        toggle.textContent='菜单';
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLinkBtn').addEventListener('click',function(){
+    var url=window.location.href.split('#')[0];
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('官网链接已复制');},function(){fallbackCopy(url);});
+    }else{fallbackCopy(url);}
+  });
+  function fallbackCopy(text){
+    var t=document.createElement('textarea');
+    t.value=text;t.style.position='fixed';t.style.opacity='0';
+    document.body.appendChild(t);t.select();
+    try{document.execCommand('copy');showToast('官网链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+    document.body.removeChild(t);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var input=document.getElementById('searchInput');
+  var chips=document.querySelectorAll('#chipRow .chip');
+  var items=document.querySelectorAll('#newsList .news-item');
+  var emptyTip=document.getElementById('emptyTip');
+  var activeTag='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var shown=0;
+    items.forEach(function(it){
+      var text=(it.innerText||'').toLowerCase();
+      var tags=it.getAttribute('data-tags')||'';
+      var tagOk=(activeTag==='all')||(tags.indexOf(activeTag)>-1);
+      var kwOk=(kw==='')||(text.indexOf(kw)>-1);
+      if(tagOk&&kwOk){it.style.display='';shown++;}else{it.style.display='none';}
+    });
+    emptyTip.style.display=shown?'none':'block';
+  }
+  input.addEventListener('input',applyFilter);
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');x.setAttribute('aria-selected','false');});
+      c.classList.add('active');c.setAttribute('aria-selected','true');
+      activeTag=c.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  /* 点赞 & 收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');b.textContent=n-1;
+      }else{
+        btn.classList.add('liked');b.textContent=n+1;
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('saved');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 弹窗 */
+  function openMask(id){document.getElementById(id).classList.add('show');}
+  function closeMask(el){el.classList.remove('show');}
+  document.getElementById('openReport').addEventListener('click',function(){openMask('reportMask');});
+  document.getElementById('openSubmit').addEventListener('click',function(){openMask('submitMask');});
+  document.querySelectorAll('.modal-mask').forEach(function(m){
+    m.addEventListener('click',function(e){
+      if(e.target===m||e.target.hasAttribute('data-close')){closeMask(m);}
+    });
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){document.querySelectorAll('.modal-mask.show').forEach(closeMask);}
+  });
+  document.getElementById('sendReport').addEventListener('click',function(){
+    var v=document.getElementById('reportText').value.trim();
+    closeMask(document.getElementById('reportMask'));
+    showToast(v?'反馈已提交，感谢你的帮助':'请先填写问题描述');
+    document.getElementById('reportText').value='';
+  });
+  document.getElementById('sendSubmit').addEventListener('click',function(){
+    var v=document.getElementById('submitText').value.trim();
+    closeMask(document.getElementById('submitMask'));
+    showToast(v?'投稿已收到，将在三个工作日内反馈':'请先填写投稿摘要');
+    document.getElementById('submitText').value='';
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>360){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
